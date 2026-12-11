@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Página de Fernando
+  </title>
+  <meta content="Página de Fernando. donde comparto mis gustos por la programación y el fut" name="description"/>
+  <meta content="Fernando, programación, fut, videojuegos, cine, música" name="keywords"/>
+  <meta content="Fernando Castañeda Domínguez" name="author"/>
+  <meta content="© 2026 Fernando Castañeda Domínguez. Todos los derechos son reservados" name="copyright"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="container my-4">
+   <header class="bg-dark text-white text-center p-5 rounded-4 shadow mb-4" id="inicio">
+    <p class="text-warning">
+     Mi espacio personal
+    </p>
+    <h1 class="display-5 fw-bold">
+     Bienvenido a la página de Fernando
+    </h1>
+    <p class="lead">
+     Escuchar música, cine, jugar futbol, jugar videojuegos
+    </p>
+    <a class="btn btn-warning" href="#planes">
+     Conoce mis planes
+    </a>
+   </header>
+   <p class="text-center">
+    Esta es una simple página web creada con HTML.
+   </p>
+   <div class="alert alert-info mt-4 mb-4 p-3" role="alert">
+    ¡Bienvenido! Aquí comparto mis gustos por la programación, el cine, la música y el fut.
+   </div>
+   <nav aria-label="Secciones de la página" class="navbar navbar-expand-lg bg-light mb-4">
+    <div class="container-fluid">
+     <a class="navbar-brand" href="#inicio">
+      Página de Fernando
+     </a>
+     <button aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar menú" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse" type="button">
+      <span class="navbar-toggler-icon">
+      </span>
+     </button>
+     <div class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav gap-2 flex-wrap">
+       <a class="btn btn-primary mb-2" href="#pasatiempos">
+        Mis pasatiempos
+       </a>
+       <a class="btn btn-success mb-2" href="#comidas">
+        Mis comidas favoritas
+       </a>
+       <a class="btn btn-warning mb-2" href="#planes">
+        Mis planes para desconectarme
+       </a>
+       <a class="btn btn-outline-primary mb-2" href="#galeriaInteractiva">
+        Galería
+       </a>
+       <a class="btn btn-outline-primary mb-2" href="#tienda">
+        Tienda
+       </a>
+       <a class="btn btn-outline-primary mb-2" href="#pendientes">
+        Pendientes
+       </a>
+       <a class="btn btn-outline-primary mb-2" href="#formulario">
+        Formulario
+       </a>
+      </div>
+     </div>
+    </div>
+   </nav>
+   <ul class="nav">
+    <li class="nav-item">
+     <a class="nav-link active" href="#pasatiempos">
+      Mis pasatiempos
+     </a>
+    </li>
+    <li class="nav-item">
+     <a class="nav-link" href="#comidas">
+      Mis comidas
+     </a>
+    </li>
+    <li class="nav-item">
+     <a class="nav-link" href="#planes">
+      Mis planes
+     </a>
+    </li>
+   </ul>
+   <h2>
+    Me gusta mucho la programación
+   </h2>
+   <h3>
+    De comer me gustan mucho las hamburguesas y los tacos
+   </h3>
+   <h4>
+    Me gusta el cine y quiero ver la peli de Cars
+   </h4>
+   <h5>
+    Me gusta mucho la música y mi género favorito es el reggaeton
+   </h5>
+   <h6>
+    Mi pasatiempo favorito es jugar fut y jugar videojuegos
+   </h6>
+   <section class="mt-4">
+    <h2 class="text-primary">
+     Mis gustos en imágenes
+    </h2>
+    <div class="carousel slide bg-dark" data-bs-ride="carousel" id="carrusel">
+     <div class="carousel-inner">
+      <div class="carousel-item active">
+       <img alt="Imagen de programación" class="d-block w-100" src="img/programar.jpeg"/>
+      </div>
+      <div class="carousel-item">
+       <img alt="Imagen del cine" class="d-block w-100" src="img/cine.jpg"/>
+      </div>
+      <div class="carousel-item">
+       <img alt="Imagen de futbol" class="d-block w-100" src="img/futbol.png"/>
+      </div>
+     </div>
+     <button aria-label="Imagen Anterior" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#carrusel" type="button">
+      <span aria-hidden="true" class="carousel-control-prev-icon">
+      </span>
+     </button>
+     <button aria-label="Imagen siguiente" class="carousel-control-next" data-bs-slide="next" data-bs-target="#carrusel" type="button">
+      <span aria-hidden="true" class="carousel-control-next-icon">
+      </span>
+     </button>
+    </div>
+   </section>
+   <section class="mt-4 p-4 bg-white rounded-4 shadow-sm" id="galeriaInteractiva">
+    <h2 class="text-primary">
+     Mi galería interactiva
+    </h2>
+    <p>
+     Agrega imágenes sobre tus gustos y pasatiempos.
+    </p>
+    <label class="form-label" for="urlImagen">
+     Dirección de la imagen
+    </label>
+    <div class="input-group mb-3">
+     <input aria-describedby="ayudaGaleria" class="form-control" id="urlImagen" placeholder="https://ejemplo.com/imagen.jpg" type="url"/>
+     <button class="btn btn-primary" id="agregarImagen" type="button">
+      <i class="bi bi-image">
+      </i>
+      Agregar imagen
+     </button>
+    </div>
+    <p class="small text-secondary" id="ayudaGaleria">
+     Usa una dirección directa de imagen (HTTP o HTTPS).
+    </p>
+    <p class="small" id="mensajeGaleria" role="status">
+    </p>
+    <div class="row row-cols-1 row-cols-md-3 g-3" id="contenedorGaleria">
+    </div>
+   </section>
+   <section class="mt-4">
+    <h2 class="text-primary">
+     Acerca de mis gustos
+    </h2>
+    <div class="row g-3">
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100">
+       <div class="card-body">
+        <h5 class="card-title">
+         Programación
+        </h5>
+        <p class="card-text">
+         Me gusta mucho la programación y aprender cosas nuevas.
+        </p>
+        <a class="btn btn-primary" href="#planes">
+         Conoce mis planes
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100">
+       <img alt="Imagen de Cars" class="card-img-top" id="imagenCars" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRryGgQHq39JP-gXZ_LGertq9JtsO0cdRXc1tYrGUh5ISHk5mgIAeR8z-M&amp;s=10"/>
+       <div class="card-body">
+        <h3 class="card-title">
+         cine
+        </h3>
+        <p class="card-text">
+         Me gusta mucho el cine y quiero ver la pelicula de Cars
+        </p>
+        <a class="btn btn-secondary" href="#planes">
+         Conoce mis planes
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100">
+       <img alt="Imagen de programar" class="card-img-top" src="img/programar.jpeg"/>
+       <div class="card-body">
+        <h3 class="card-title">
+         Programar
+        </h3>
+        <p class="card-text">
+         Me gusta mucho Programar.
+        </p>
+        <a class="btn btn-success" href="#pasatiempos">
+         Conoce mis pasatiempos
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100">
+       <img alt="Imagen de CR7" class="card-img-top" src="img/futbol.png"/>
+       <div class="card-body">
+        <h3 class="card-title">
+         Fut
+        </h3>
+        <p class="card-text">
+         Me gusta mucho jugar videojuegos y quiero jugar FiFA.
+        </p>
+        <a class="btn btn-success" href="#pasatiempos">
+         Conoce mis pasatiempos
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 border-warning border-3 rounded-4">
+       <img alt="Imagen CR7" class="card-img-top" src="img/cr7.jpg"/>
+       <div class="card-body">
+        <h3 class="card-title">
+         El mejor Jugador del mundo
+        </h3>
+        <p class="card-text">
+         Me gusta mucho el futbol y mi jugador favorito es CR7
+        </p>
+        <a class="btn btn-danger" href="#pasatiempos">
+         Conoce mis pasatiempos
+        </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="mt-4" id="tienda">
+    <h2 class="text-primary">
+     Tienda de Fernando
+    </h2>
+    <p>
+     Conoce mis productos de colección
+    </p>
+    <div class="row justify-content-center g-4 align-items-start">
+     <div class="col-12 col-md-6 col-lg-4">
+      <div class="card" id="tarjetaProducto">
+       <img alt="Botellitas de colección" class="img-fluid mx-auto producto-imagen" src="img/botellitas2.jpg" width="200"/>
+       <div class="card-body text-center">
+        <h5 class="card-title">
+         Botellitas de colección
+        </h5>
+        <p class="card-text">
+         Botellitas de colección
+        </p>
+        <h4 class="text-success">
+         $1,500.00
+        </h4>
+        <p aria-live="polite" class="text-danger fw-bold" id="mensajeProducto" role="status" style="display: none;">
+        </p>
+        <button class="btn btn-success mb-2" id="seleccionarProducto" type="button">
+         <i class="bi bi-cart-plus">
+         </i>
+         Seleccionar producto
+        </button>
+        <button class="btn btn-danger mb-2" disabled="" id="retirarProducto" type="button">
+         <i class="bi bi-cart-x">
+         </i>
+         Retirar producto
+        </button>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-6 col-lg-4">
+      <div class="card shadow-sm rounded-4 overflow-hidden">
+       <div class="card-header bg-dark text-white">
+        <i class="bi bi-cart3">
+        </i>
+        Mi carrito de compras
+        <span class="badge bg-warning text-dark" id="contadorCarrito">
+         0
+        </span>
+       </div>
+       <div class="card-body">
+        <p class="text-secondary" id="carritoVacio">
+         Tu carrito está vacío.
+        </p>
+        <ul aria-live="polite" class="list-group mb-3" id="listaCarrito">
+        </ul>
+        <hr/>
+        <h5>
+         Total de compra:
+        </h5>
+        <h3 class="text-successs" id="totalCarrito">
+         $0.00
+        </h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="mt-4" id="testimonios">
+    <h2 class="text-primary">
+     Testimonios
+    </h2>
+    <p class="text-center">
+    </p>
+    <div class="row g-3">
+     <div class="col-12 col-md-4">
+      <div class="card h-100 text-center shadow">
+       <div class="card-body">
+        <img alt="Foto de testimonio 1" class="rounded-circle mx-auto foto-testimonio" src="img/Testimonio1.avif"/>
+        <h5 class="card-title">
+         Erick Martínez
+        </h5>
+        <p class="card-text">
+         "Me encanta la página de Fernando, y la sección
+                                de lucha libre"
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-4">
+      <div class="card h-100 text-center shadow">
+       <div class="card-body">
+        <img alt="Foto de testimonio 1" class="rounded-circle mx-auto foto-testimonio" src="img/Testimonio 2.webp"/>
+        <h5 class="card-title">
+         Luis Gómez
+        </h5>
+        <p class="card-text">
+         "Me gusta mucho la sección de programación
+                                y los consejos que da Fernando"
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="col-12 col-md-4">
+      <div class="card h-100 text-center shadow">
+       <div class="card-body">
+        <img alt="Foto de testimonio 1" class="rounded-circle mx-auto foto-testimonio" src="img/Testimonio3.jpeg"/>
+        <h5 class="card-title">
+         Mariano López
+        </h5>
+        <p class="card-text">
+         "Me gusta mucho la sección de cine y los
+                                comentarios de Fernando"
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section>
+    <h2 id="pasatiempos">
+     Cosas que hago en mi tiempo libre
+    </h2>
+    <ul>
+     <li>
+      Jugar futbol
+     </li>
+     <li>
+      Ver peliculas
+     </li>
+     <li>
+      Ver videos en internet
+     </li>
+     <li>
+      Tomar fotografias
+     </li>
+     <li>
+      Ver comediantes en internet
+     </li>
+    </ul>
+   </section>
+   <section>
+    <h2>
+     Conoce más sobre mis gustos
+    </h2>
+    <ul class="nav nav-tabs">
+     <li class="nav-item">
+      <button class="nav-link active" data-bs-target="#programacion" data-bs-toggle="tab" type="button">
+       Programación
+      </button>
+     </li>
+     <li class="nav-item">
+      <button class="nav-link" data-bs-target="#cine" data-bs-toggle="tab" type="button">
+       Cine
+      </button>
+     </li>
+     <li class="nav-item">
+      <button class="nav-link" data-bs-target="#futbol" data-bs-toggle="tab" type="button">
+       Futbol
+      </button>
+     </li>
+    </ul>
+    <div class="tab-content mt-3">
+     <div class="tab-pane fade show active" id="programacion">
+      <p>
+       Me gusta aprender HTML, CSS y crear páginas web.
+      </p>
+     </div>
+     <div class="tab-pane fade" id="cine">
+      <p>
+       Me gustan las películas, especialmente Cars.
+      </p>
+     </div>
+     <div class="tab-pane fade" id="futbol">
+      <p>
+       Me gusta el futbol Europeo y CR7.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section>
+    <h2 id="comidas">
+     Mis comidas favoritas
+    </h2>
+    <ol>
+     <li>
+      Tacos
+     </li>
+     <li>
+      Hamburguesas
+     </li>
+    </ol>
+   </section>
+   <h2 id="planes">
+    Mis planes para desconectarme
+   </h2>
+   <div class="table-responsive">
+    <table class="table table-bordered">
+     <tr>
+      <th>
+       Tiempo disponible
+      </th>
+      <th>
+       Planes
+      </th>
+      <th>
+       Qué necesito
+      </th>
+     </tr>
+     <tr>
+      <td>
+       15 minutos
+      </td>
+      <td>
+       Escuchar música
+      </td>
+      <td>
+       Audífonos y playlist
+      </td>
+     </tr>
+     <tr>
+      <td>
+       45 minutos
+      </td>
+      <td>
+       Jugar un partido
+      </td>
+      <td>
+       Juego y control
+      </td>
+     </tr>
+     <tr>
+      <td>
+       2 horas
+      </td>
+      <td>
+       Ver una película
+      </td>
+      <td>
+       Película y palomitas
+      </td>
+     </tr>
+    </table>
+   </div>
+   <section class="mt-4 p-4 bg-white rounded-4 shadow-sm" id="pendientes">
+    <h2 class="text-primary">
+     Mi lista de pendientes
+    </h2>
+    <label class="form-label" for="nuevaTarea">
+     Escribe un pendiente
+    </label>
+    <div class="input-group mb-3">
+     <input class="form-control" id="nuevaTarea" placeholder="Escribe un pendiente" type="text"/>
+     <button class="btn btn-success" id="agregarTarea" type="button">
+      Agregar pendiente
+     </button>
+     <button class="btn btn-danger" id="eliminarTarea" type="button">
+      Eliminar primer pendiente
+     </button>
+    </div>
+    <ul aria-live="polite" class="list-group" id="listaTareas">
+     <li class="list-group-item" id="tarea1">
+      Practicar programación
+     </li>
+     <li class="list-group-item" id="tarea2">
+      Jugar futbol
+     </li>
+     <li class="list-group-item" id="tarea3">
+      Ver una película
+     </li>
+    </ul>
+   </section>
+   <section class="mt-4">
+    <h2>
+     Más información sobre mí
+    </h2>
+    <button class="btn btn-primary" data-bs-target="#panelFernando" data-bs-toggle="offcanvas" type="button">
+     Conoce más sobre Fernando
+    </button>
+    <div aria-labelledby="tituloPanel" class="offcanvas offcanvas-end" id="panelFernando" tabindex="-1">
+     <div class="offcanvas-header">
+      <h5 id="tituloPanel">
+       Acerca de Fernando
+      </h5>
+      <button aria-label="Cerrar" class="btn-close" data-bs-dismiss="offcanvas" type="button">
+      </button>
+     </div>
+     <div class="offcanvas-body">
+      <p>
+       Me gusta la programación, el cine y el futbol.
+      </p>
+      <p>
+       También disfruto escuchar Joan Sebastian y ver Cars
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="mt-4 p-4 border rounded-3 bg-light" id="formulario">
+    <h2 class="text-center">
+     ¿Qué tanto tenemos en común?
+    </h2>
+    <p class="text-center">
+     Cuéntame un poco sobre ti y comparte tus gustos.
+    </p>
+    <form id="formularioGustos">
+     <label class="form-label" for="nombre">
+      ¿Cómo te llamas?
+     </label>
+     <input class="form-control mb-3" id="nombre" name="nombre" placeholder="Escribe tu nombre" required="" type="text"/>
+     <label class="form-label" for="tema">
+      ¿Qué tema te gusta más?
+     </label>
+     <select class="form-select mb-3" id="tema" name="tema" required="">
+      <option disabled="" selected="" value="">
+       Selecciona una opción
+      </option>
+      <option value="futbol">
+       futbol
+      </option>
+      <option value="música">
+       música
+      </option>
+      <option value="CR7">
+       CR7
+      </option>
+      <option value="Cine">
+       Cine
+      </option>
+     </select>
+     <p>
+      ¿Qué haces en tu tiempo libre?
+     </p>
+     <div class="form-check">
+      <input checked="" class="form-check-input" id="gustoFutbol" name="pasatiempos" type="checkbox" value="Jugar futbol"/>
+      <label class="form-check-label" for="gustoFutbol">
+       Jugar futbol
+      </label>
+     </div>
+     <div class="form-check">
+      <input class="form-check-input" id="gustoMusica" name="pasatiempos" type="checkbox" value="Escuchar música"/>
+      <label class="form-check-label" for="gustoMusica">
+       Escuchar música
+      </label>
+     </div>
+     <div class="form-check mb-3">
+      <input class="form-check-input" id="hamburguesas" name="pasatiempos" type="checkbox" value="Comer hamburguesas"/>
+      <label class="form-check-label" for="hamburguesas">
+       Comer hamburguesas
+      </label>
+     </div>
+     <p>
+      ¿Qué cantante de música prefieres?
+     </p>
+     <div class="form-check">
+      <input checked="" class="form-check-input" id="vicenteFernandez" name="musica" type="radio" value="Vicente Fernandez"/>
+      <label class="form-check-label" for="vicenteFernandez">
+       Vicente Fernandez
+      </label>
+     </div>
+     <div class="form-check">
+      <input class="form-check-input" id="joanSebastian" name="musica" type="radio" value="Joan Sebastian"/>
+      <label class="form-check-label" for="joanSebastian">
+       Joan Sebastian
+      </label>
+     </div>
+     <div class="form-check mb-3">
+      <input class="form-check-input" id="otro" name="musica" type="radio" value="Otro Cantante"/>
+      <label class="form-check-label" for="otro">
+       Otro Cantante
+      </label>
+     </div>
+     <label class="form-label" for="recomendacion">
+      Recomiéndame una película, canción o videojuego
+     </label>
+     <textarea class="form-control mb-3" id="recomendacion" name="recomendacion" placeholder="Escribe aquí tu recomendación..." rows="3"></textarea>
+     <div class="d-flex flex-wrap gap-2">
+      <button class="btn btn-primary" type="submit">
+       Enviar respuestas
+      </button>
+      <button class="btn btn-secondary" type="reset">
+       Limpiar formulario
+      </button>
+     </div>
+     <div class="alert alert-success mt-3" hidden="" id="mensajeFormulario" role="status">
+     </div>
+    </form>
+   </section>
+   <footer class="mt-4 p-4 bg-dark text-white rounded-3 text-center">
+    <p class="mb-2">
+     © 2026 Página de Fernando
+    </p>
+    <h2 class="h5">
+     Tasse d’Amour
+    </h2>
+    <p>
+     Conoce nuestras redes sociales
+    </p>
+    <div class="redes-sociales d-flex flex-wrap justify-content-center gap-3 mb-3">
+     <a aria-label="Instagram de Tasse d’Amour" class="instagram" href="https://www.instagram.com/tasseamour/" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-instagram">
+      </i>
+     </a>
+     <a aria-label="TikTok de Tasse d’Amour" class="tiktok" href="https://www.tiktok.com/@tassedamourmex" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-tiktok">
+      </i>
+     </a>
+     <a aria-label="Facebook de Tasse d’Amour" class="facebook" href="https://www.facebook.com/share/1B6ZSmayk5/" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-facebook">
+      </i>
+     </a>
+     <a aria-label="WhatsApp de Tasse d’Amour" class="whatsapp" href="https://wa.me/527223495316" rel="noopener noreferrer" target="_blank">
+      <i class="bi bi-whatsapp">
+      </i>
+     </a>
+     <a aria-label="Llamar a Tasse d’Amour" class="telefono" href="tel:+527223495316">
+      <i class="bi bi-telephone-fill">
+      </i>
+     </a>
+    </div>
+    <p>
+     <a class="text-white" href="tel:+527223495316">
+      +52 722 349 5316
+     </a>
+    </p>
+    <a class="btn btn-light" href="#inicio">
+     Volver al inicio
+    </a>
+   </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
