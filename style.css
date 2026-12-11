@@ -1,0 +1,54 @@
+/* ========== ESTILOS GENERALES ========== */
+html { scroll-behavior: smooth; }
+body { background-color: white; font-family: Arial, sans-serif; color: #222222; }
+h1 { color: darkblue; margin-top: 24px; }
+header h1 { color: white; margin-top: 0; }
+section { margin-bottom: 32px; scroll-margin-top: 20px; }
+.box { background-color: darkcyan; border: 2px solid navy; padding: 16px; margin-bottom: 24px; }
+.destacado { color: darkgreen; font-weight: bold; }
+img { display: block; max-width: 100%; height: auto; }
+.navbar-brand { font-weight: bold; }
+/* ========== CARRUSEL Y TARJETAS ========== */
+#carrusel { border-radius: 16px; overflow: hidden; }
+#carrusel .carousel-item img { width: 100%; height: 380px; object-fit: cover; margin: 0; }
+.card { border-radius: 12px; overflow: hidden; }
+.card-img-top { width: 100%; height: 200px; object-fit: cover; }
+.foto-testimonio { width: 110px; height: 110px; object-fit: cover; margin-bottom: 15px; }
+/* ========== GALERÍA INTERACTIVA ========== */
+.imagen-galeria { width: 100%; height: 220px; object-fit: cover; margin: 0; border-radius: 12px; transition: transform .3s; }
+.imagen-galeria:hover { transform: scale(1.03); }
+/* ========== TIENDA Y CARRITO ========== */
+#tarjetaProducto { border-radius: 16px; transition: transform .3s; }
+#tarjetaProducto:hover { transform: translateY(-4px); }
+.producto-imagen { width: 200px; height: 220px; object-fit: contain; margin-top: 15px; }
+#listaCarrito li, #listaTareas li { margin-bottom: 5px; border-radius: 8px; overflow-wrap: anywhere; }
+/* ========== TABLAS Y FORMULARIO ========== */
+table { border-collapse: collapse; background-color: white; }
+th, td { border: 1px solid #666666; padding: 8px; }
+.table th { background-color: beige; }
+.tab-content { padding: 16px; background: #f8f9fa; border-radius: 8px; }
+#mensajeFormulario { white-space: pre-line; overflow-wrap: anywhere; }
+#formularioGustos label { cursor: pointer; }
+/* ========== REDES SOCIALES ========== */
+.redes-sociales a { color: white; font-size: 28px; text-decoration: none; transition: color .3s, transform .3s; }
+.redes-sociales a:hover { transform: translateY(-3px); }
+.redes-sociales .instagram:hover { color: #E1306C; }
+.redes-sociales .tiktok:hover { color: #25F4EE; }
+.redes-sociales .facebook:hover { color: #1877F2; }
+.redes-sociales .whatsapp:hover { color: #25D366; }
+.redes-sociales .telefono:hover { color: #F5D39A; }
+/* ========== DISEÑO RESPONSIVO ========== */
+@media (max-width: 991.98px) { .navbar-nav { margin-top: 12px; } }
+@media (max-width: 600px) {
+    header .display-5, h1 { font-size: 1.5rem; }
+    header { padding: 24px !important; }
+    #carrusel .carousel-item img { height: 220px; }
+    .input-group { gap: 6px; }
+    .input-group > .form-control { flex: 1 1 100%; min-width: 0; border-radius: 6px !important; }
+    .input-group > .btn { flex: 1 1 auto; border-radius: 6px !important; }
+}
+@media (min-width: 768px) { h1 { font-size: 2.5rem; } }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .imagen-galeria, #tarjetaProducto, .redes-sociales a { transition: none; }
+}
